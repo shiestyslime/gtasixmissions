@@ -113,3 +113,22 @@ Community guides: none added or corrected this run. New guides need two independ
 Not verified, left out: patch download sizes (one dataminer via Vice only), Ultimate Edition Upgrade showing "Unavailable" on the US PlayStation Store add-on list (cause unclear), any second patch, PC version, online mode.
 
 Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
+
+## 2026-11-29
+
+Post-launch run. Release confirmed on Rockstar Newswire: "Grand Theft Auto VI Now Available", dated November 19, 2026 (https://www.rockstargames.com/newswire). Signal used: review score questions, since the aggregator numbers changed after launch.
+
+Pages changed: reviews.
+
+Facts added:
+
+- {reported} Metacritic PS5 on November 29: 99 from 155 critic reviews, all positive (reviews answer, score table, FAQ). Source: https://www.metacritic.com/game/grand-theft-auto-vi/
+- {reported} Metacritic PS5 user score on November 29: 5.7, "Mixed or Average", from about 130,600 ratings, 51% positive and 42% negative (reviews, new FAQ "What is GTA 6's Metacritic user score?"). Source: same Metacritic page.
+- {reported} OpenCritic on November 29: 98 Top Critic Average, 100% recommend, 110 critic reviews (reviews answer, score table, FAQ). November 18 values kept for comparison. Source: https://opencritic.com/game/15398/grand-theft-auto-vi
+- Rechecked: Rockstar Support's GTA VI launch updates page still lists only the November 23 update. No newer game patch. Source: https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s
+
+Community guides: none added or corrected this run. Each step needs two independent first-hand groups, read or watched in full; that review did not fit this run.
+
+Not verified, left out: OpenCritic "Player Rating" (marked new, basis unclear), third-party patch trackers (all pre-launch, no Rockstar notes).
+
+Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
