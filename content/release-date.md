@@ -6,7 +6,7 @@ order: 1
 description: Check the GTA 6 release date, PS5 unlock times for the US, UK, Australia and New Zealand stores, Xbox Cloud Gaming start, platforms and storage.
 answer: {confirmed} The PS5 rollout has started in New Zealand and Australia. The U.S. PlayStation Store lists **9 p.m. Pacific on November 18**, which is **midnight Eastern on November 19**. Choose the store region that owns your copy to see its time on your clock.
 answer_postlaunch: {confirmed} GTA 6 released on **November 19, 2026** on PS5 and Xbox Series X|S. Xbox One players can stream through Xbox Cloud Gaming in supported markets.
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 ## When does GTA 6 come out?
@@ -114,7 +114,9 @@ PSSR upscaling and ray-traced shadows. Rockstar's frame rate target is 30 fps.
 
 ### Is there a GTA 6 day-one patch?
 
-{reported} Vice reported on November 13 that a PS5 update, version 1.002, began reaching some players before launch. Vice put its size at about 1 GB, based on a PlayStation size-tracking account. Rockstar has not published patch notes or called it a day-one patch.
+{reported} Vice reported on November 13 that a PS5 update, version 1.002, began reaching some players before launch. Rockstar did not publish notes for it.
+
+{confirmed} The first post-launch update arrived on November 23, 2026. Rockstar’s notes list fixes for crashes, autosaving and story phone calls that did not trigger. [See the full list of fixes](/launch-help/#latest-update).
 
 ### How big is the GTA 6 download?
 
@@ -135,4 +137,5 @@ Rockstar's guidance is up to 212 GB of available space depending on the device. 
 - [Rockstar's boxed code and editions guide](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions)
 - [Rockstar's May 2026 release announcement](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026)
 - [Vice: GTA 6 PS5 update 1.002 reported at about 1 GB](https://www.vice.com/en/article/gta-6-day-one-patch-ps5-version-1002/)
+- [Rockstar Support: GTA VI launch update notes](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s)
 - [Rockstar's November 2026 release announcement](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026)

@@ -94,3 +94,22 @@ Build and check: `node build.mjs` built 14 pages, `node check.mjs` reported 0 pr
 - Published a searchable, spoiler-controlled checklist of 152 campaign entries. It includes all 95 distinct named missions appearing in the Press Start, PC Gamer and DayOne recap lists, plus optional work and shorter objectives from PowerPyx. GTA Base supplies extra individual mission references. Counts from different playthroughs are attributed in the guide.
 - Added 35 total standalone opening mission guides, chapter companions, and sourced mission tips. Readers can track completion in their browser and find a current map prompt without opening later chapters. Added seven credited gameplay videos, including four links to specific visible moments.
 - Answered player questions about the impound car, a missing story marker, chapter saves, missed side jobs and postgame free roam. Removed the old fact-label legend and unanswered placeholder sections. Search notifications now include updates to the chapter catalog and its tips.
+
+## 2026-11-28
+
+Post-launch run. Release confirmed on the US PlayStation Store page, which sells the game and shows verified-owner ratings dated November 27 and 28. A Rockstar Newswire post titled "Grand Theft Auto VI Now Available" appeared in search results but was not opened. Signal used: Rockstar's first post-launch update, which fixes story phone calls that did not trigger (a progress blocker).
+
+Pages changed: launch-help, progression, release-date, editions-price.
+
+Facts added:
+
+- {confirmed} First post-launch update, November 23, 2026. Fixes crashes, autosave, phone calls that did not trigger (including story and mission-unlock calls), a Wanted Level that could not be lost, stuck weather, the gym deadlift bar, and partners not handing over bags for fences (launch-help, new "Crashes, autosave or a call that never comes" section; progression "No new mission showing"; release-date day-one patch FAQ). Source: Rockstar Support, GTA VI Launch Updates. https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s
+- {reported} Version 01.002.002 on PS5 and 1.0.2.2 on Xbox; PS5 rollout in waves over about six hours (launch-help). Source: Vice. https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/
+- {confirmed} The Vintage Vice City Pack is now sold on its own for $4.99 on the US PlayStation Store (editions-price). Source: https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001
+- Rechecked: US PlayStation Store prices are still $79.99 and $99.99.
+
+Community guides: none added or corrected this run. New guides need two independent first-hand groups per step, read or watched in full; that review did not fit this run.
+
+Not verified, left out: patch download sizes (one dataminer via Vice only), Ultimate Edition Upgrade showing "Unavailable" on the US PlayStation Store add-on list (cause unclear), any second patch, PC version, online mode.
+
+Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.

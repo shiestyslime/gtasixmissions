@@ -5,7 +5,7 @@ slug: editions-price
 order: 2
 description: Compare GTA 6 Standard and Ultimate at US stores, see exactly what $20 adds, and find the right digital or boxed copy for PS5 and Xbox.
 answer: {confirmed} **Standard is $79.99 and includes the full game.** Ultimate is $99.99 and adds vehicles, weapons, shops and bonus activities. Start with Standard if you're unsure. You can add the Ultimate upgrade later. Boxed Standard contains a download code.
-updated: 2026-11-18
+updated: 2026-11-28
 ---
 
 ## How much does GTA 6 cost?
@@ -40,6 +40,7 @@ Deciding whether to buy the game at all? [Compare the first reviews and watch ga
 Rockstar announced the Vintage Vice City Pack for eligible launch purchases. Official digital listings also describe a one-month GTA+ offer with its own redemption conditions. Use the offer on your local store page to confirm eligibility, end date and renewal terms.
 
 - {confirmed} **Deadline.** PlayStation includes the pack with digital purchases made before 11:59:59 p.m. local time on November 19, 2026. The US Xbox Store lists the same cutoff date.
+- {confirmed} **Missed it?** The US PlayStation Store now sells the Vintage Vice City Pack on its own for $4.99 (checked November 28, 2026).
 - {confirmed} **GTA+ month.** The US PlayStation Store says it must be claimed by March 31, 2027. The US Xbox Store says it must be redeemed within 180 days of the pre-order.
 - {confirmed} **Upgrade only.** The US PlayStation Store says the Ultimate Edition Upgrade on its own does not qualify for the offer.
  [Check exact unlock timing separately](/release-date/#when-does-gta-6-come-out).
@@ -73,6 +74,7 @@ Standard gives you the full base game for $20 less at the checked US prices. Cho
 ## Sources
 
 - [PlayStation support: GTA 6 bonus content and Vintage Vice City Pack cutoff](https://www.playstation.com/en-us/support/games/gta-vi-game/)
+- [US PlayStation Store: Vintage Vice City Pack add-on](https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-CONTENTPACK00001)
 - [Rockstar Support editions, boxed copies and upgrade details](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions)
 - [Take-Two’s pre-order and pricing announcement](https://ir.take2games.com/node/32311/pdf)
 - [US PlayStation Store edition prices and offer terms](https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001/)

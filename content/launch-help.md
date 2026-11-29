@@ -5,7 +5,7 @@ slug: launch-help
 order: 3
 description: Fix GTA 6 storage errors, boxed codes, missing or locked downloads and Xbox One cloud access. Check offline play on PS5 and official server status.
 answer: Check [free space on the install drive](/launch-help/#not-enough-space), [which account redeemed the boxed code](/launch-help/#boxed-code-not-working), or [when your copy unlocks](/launch-help/#game-missing-or-locked). Xbox One plays through [cloud streaming](/launch-help/#xbox-one-cloud-gaming). For offline play or a possible outage, see [offline play and service status](/launch-help/#offline-play-and-service-status).
-updated: 2026-11-17
+updated: 2026-11-28
 ---
 
 ## Not enough space
@@ -73,6 +73,22 @@ If the game is installed but will not start on a second console or account, Play
 2. Buy GTA 6 separately. Use eligible Game Pass cloud access or purchased cloud playtime in supported markets. Check your console store for local availability and price.
 3. Use the Xbox Cloud Gaming option on your console. A native install compatibility message on Xbox One is expected. Streaming from your own console with Remote Play is a separate feature.
 
+## Crashes, autosave or a call that never comes {#latest-update}
+
+{confirmed} Rockstar released the first post-launch update on November 23, 2026. Its notes list fixes for:
+
+- several crashes
+- the game not autosaving correctly
+- phone calls that did not trigger, including calls that move the story on or unlock missions
+- a Wanted Level that could not be lost
+- weather that stayed the same for a long time
+- the gym deadlift bar not working
+- partners not handing over bags to sell to fences
+
+Install the update before you report one of these problems. {reported} Vice lists it as version 01.002.002 on PS5 and 1.0.2.2 on Xbox Series X|S. Vice says it reached PS5 players in waves over about six hours.
+
+If a problem continues after the update, report it to Rockstar Support.
+
 ## Offline play and service status
 
 ### Can you play GTA 6 offline on PS5?
@@ -123,6 +139,8 @@ Already playing? [Find a mission or objective](/missions/).
 - [U.S. PlayStation Store GTA VI listing: offline play and online features](https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001)
 - [PlayStation: turn on Console Sharing and Offline Play on PS5](https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/)
 - [PlayStation GTA VI support: which team handles which problem](https://www.playstation.com/en-us/support/games/gta-vi-support/)
+- [Rockstar Support: GTA VI launch update notes](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s)
+- [Vice: GTA 6 update 01.002.002 version numbers and rollout](https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/)
 - [PlayStation Network service status](https://status.playstation.com/)
 - [Xbox status](https://support.xbox.com/en-US/xbox-live-status)
 - [Rockstar Games service status](https://support.rockstargames.com/servicestatus)
