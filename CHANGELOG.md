@@ -132,3 +132,21 @@ Community guides: none added or corrected this run. Each step needs two independ
 Not verified, left out: OpenCritic "Player Rating" (marked new, basis unclear), third-party patch trackers (all pre-launch, no Rockstar notes).
 
 Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
+
+## 2026-11-30
+
+Post-launch run. Release still confirmed on Rockstar Newswire ("Grand Theft Auto VI Now Available", November 19, 2026). Signal used: check for a second post-launch patch, the most likely source of new blocker fixes.
+
+Pages changed: none. The build refreshed the secondary news feed (data/news.json).
+
+Rechecked, no change:
+
+- Rockstar Support's GTA VI launch updates page is still "Last Updated: November 23, 2026" and lists only that update. Source: https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s
+- Rockstar Newswire has no GTA VI post after November 23 (The Album Deluxe Edition). Source: https://www.rockstargames.com/newswire
+- Third-party patch trackers found in search still cover only the two pre-launch patches.
+
+Community guides: none added or corrected this run. Each step needs two independent first-hand groups, read or watched in full; that review did not fit this run.
+
+Not verified, left out: the PlayStation Ultimate Edition Upgrade price (the US store page shows no price when signed out).
+
+Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
