@@ -194,3 +194,22 @@ Community guides: none added or corrected this run. Each step needs two independ
 Not verified, left out: the per-platform version numbers for the November 30 update (01.003.000 and 1.0.3.0 come only from third-party trackers) and its download sizes. Shacknews names the duplicate mission "Catering Truck"; Rockstar's own page says "Fully Catered", which was used.
 
 Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
+
+## 2026-12-08
+
+Post-launch run. Release still confirmed (November 19, 2026; `communityGuides.releaseSource` in site.json). Signal used: review score questions. The aggregator counts moved since December 7.
+
+Pages changed: reviews.
+
+Facts added:
+
+- {reported} Metacritic on December 8: Metascore 99 from 158 critic reviews, all positive. Platform list unchanged: PS5 99 from 164 reviews, Xbox Series X 99 from 14 reviews. User score 6.2, "Mixed or Average", from about 126,900 ratings, 54% positive and 37% negative (answer, score table, FAQ). Source: https://www.metacritic.com/game/grand-theft-auto-vi/
+- {reported} OpenCritic on December 8: 98 Top Critic Average, 100% recommend, 158 critic reviews, up from 141 (score table, FAQ). Source: https://opencritic.com/game/15398/grand-theft-auto-vi
+
+Rechecked: search found no GTA VI title update after the November 30 update (930.087.001). Outlet patch coverage and third-party trackers still end there.
+
+Community guides: none added or corrected this run. Each step needs two independent first-hand groups, watched or read in full. That review did not fit this run.
+
+Not verified, left unchanged: the Rockstar Support launch updates page (timed out twice) and Rockstar Newswire (the page renders client-side, so no posts were readable). OpenCritic's player rating was left out because its basis is unclear.
+
+Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
