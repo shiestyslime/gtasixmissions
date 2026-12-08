@@ -4,13 +4,13 @@ nav: Reviews
 slug: reviews
 order: 9
 description: Compare GTA 6 review scores, watch two critics’ video reviews and see where reviewers disagree on the opening missions, performance and campaign length.
-answer: {reported} GTA 6 reviews are out. On December 1, 2026, Metacritic showed **99** for the PS5 version from 157 reviews, and OpenCritic showed a **98** Top Critic Average, with 100% of critics recommending it.
-updated: 2026-12-01
+answer: {reported} GTA 6 reviews are out. On December 7, 2026, Metacritic showed a **99** Metascore from 158 critic reviews, and OpenCritic showed a **98** Top Critic Average, with 100% of critics recommending it.
+updated: 2026-12-07
 ---
 
 ## Are GTA 6 reviews out?
 
-{reported} Yes. Reviews went live on November 18, 2026, one day before launch. On launch eve, Metacritic and OpenCritic both showed 99. By December 1, Metacritic still showed 99 and OpenCritic's average had moved to 98 as more reviews arrived.
+{reported} Yes. Reviews went live on November 18, 2026, one day before launch. On launch eve, Metacritic and OpenCritic both showed 99. By December 7, Metacritic still showed 99 and OpenCritic's average had moved to 98 as more reviews arrived.
 
 > These scores come from the aggregator sites and the outlets' own pages. They are not our own review. We have not played the game yet.
 
@@ -21,12 +21,12 @@ updated: 2026-12-01
 
 ## GTA 6 review scores
 
-| Source | Score on Dec 1 | Reviews counted on Dec 1 | Score on Nov 18 |
+| Source | Score on Dec 7 | Reviews counted on Dec 7 | Score on Nov 18 |
 |---|---|---|---|
-| [Metacritic](https://www.metacritic.com/game/grand-theft-auto-vi/) (PS5) | 99 | 157 | 99 (147 reviews) |
-| [OpenCritic](https://opencritic.com/game/15398/grand-theft-auto-vi) | 98 Top Critic Average, 100% recommend | 119 | 99, 99% recommend (81 reviews) |
+| [Metacritic](https://www.metacritic.com/game/grand-theft-auto-vi/) | 99 | 158 | 99 (147 PS5 reviews) |
+| [OpenCritic](https://opencritic.com/game/15398/grand-theft-auto-vi) | 98 Top Critic Average, 100% recommend | 141 | 99, 99% recommend (81 reviews) |
 
-{reported} On December 1, Metacritic listed all 157 PS5 critic reviews as positive, with none mixed or negative. Its Xbox Series X page also showed 99, from far fewer reviews. Kotaku wrote that the 99 ties the highest Metacritic score on record.
+{reported} On December 7, Metacritic listed all 158 critic reviews behind its main Metascore as positive, with none mixed or negative. Its platform list showed 99 for PS5 from 164 reviews and 99 for Xbox Series X from 14 reviews. The two PS5 counts on the page did not match. Kotaku wrote that the 99 ties the highest Metacritic score on record.
 
 ### Outlet scores
 
@@ -79,15 +79,15 @@ These are the highest-platform scores. GTA 6's 99 is above all three.
 
 ### What is GTA 6's Metacritic score?
 
-99 for the PS5 version, from 157 critic reviews on December 1, 2026. The score can still change as more reviews are added.
+A Metascore of 99 from 158 critic reviews on December 7, 2026. The PS5 version also showed 99. The score can still change as more reviews are added.
 
 ### What is GTA 6's Metacritic user score?
 
-{reported} On December 1, 2026, the PS5 user score was 6.0, rated "Mixed or Average", from about 118,800 user ratings. About 53% were positive and 39% negative. On November 29 it was 5.7 from about 130,600 ratings, so the rating count can go down as well as up. User ratings are open to anyone and can move quickly. The critic score is a separate number.
+{reported} On December 7, 2026, the user score was 6.1, rated "Mixed or Average", from about 125,800 user ratings. About 54% were positive and 38% negative. On December 1 it was 6.0 from about 118,800 ratings, and on November 29 it was 5.7 from about 130,600, so the rating count can go down as well as up. User ratings are open to anyone and can move quickly. The critic score is a separate number.
 
 ### What is GTA 6's OpenCritic score?
 
-A Top Critic Average of 98, with 100% of critics recommending it, from 119 critic reviews on December 1, 2026. On November 18 it showed 99 from 81 reviews.
+A Top Critic Average of 98, with 100% of critics recommending it, from 141 critic reviews on December 7, 2026. On November 18 it showed 99 from 81 reviews.
 
 ### When is the GTA 6 review embargo?
 

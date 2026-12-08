@@ -174,3 +174,23 @@ Community guides: none added or corrected this run. Each step needs two independ
 Not verified, left out: OpenCritic "Player Rating" (marked new, basis unclear), the reason Metacritic's user rating count fell.
 
 Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
+
+## 2026-12-07
+
+Post-launch run. Release still confirmed on Rockstar Newswire ("Grand Theft Auto VI Now Available", November 19, 2026). Signal used: a second post-launch patch that fixes story progress blockers, found through outlet patch-note coverage and then read on Rockstar Support.
+
+Pages changed: launch-help, progression, release-date, chapter-4-missions, reviews.
+
+Facts added:
+
+- {confirmed} Title Update 930.087.001, November 30, 2026, PS5 and Xbox Series X|S. Fixes progress blockers in every chapter, stuck optional missions, story missions not becoming available, Fully Catered appearing twice (a game reboot now clears it), character switching blocked after Missing Tourists in Chapter 3, the It's a Date marker disappearing, all mission markers vanishing, time of day stuck in Chapter 2, stuck or fast weather, black screens, crashes, false autosave warnings, wrong Xbox frame rate after resume, GPS faults, missing Ultimate Edition store items and BuckMe interest (launch-help "latest update" section, now with a "First update" subsection; progression "No new mission showing"; release-date day-one patch FAQ; chapter-4-missions VCIA Takedown and It's A Date sections). Source: Rockstar Support. https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s
+- {reported} Metacritic on December 7: Metascore 99 from 158 critic reviews, all positive. Platform list: PS5 99 from 164 reviews, Xbox Series X 99 from 14 reviews (the page's two PS5 counts differ). User score 6.1, "Mixed or Average", from about 125,800 ratings, 54% positive and 38% negative (reviews). Source: https://www.metacritic.com/game/grand-theft-auto-vi/
+- {reported} OpenCritic on December 7: 98 Top Critic Average, 100% recommend, 141 critic reviews (reviews). Source: https://opencritic.com/game/15398/grand-theft-auto-vi
+
+Rechecked: Rockstar's original launch updates page still says "Last Updated: November 23, 2026"; the November 30 notes sit on their own Rockstar Support page. Newswire has no GTA VI patch post after November 23 (December 3 post is a Rockstar Store item).
+
+Community guides: none added or corrected this run. Each step needs two independent first-hand groups, watched or read in full; that review did not fit this run.
+
+Not verified, left out: the per-platform version numbers for the November 30 update (01.003.000 and 1.0.3.0 come only from third-party trackers) and its download sizes. Shacknews names the duplicate mission "Catering Truck"; Rockstar's own page says "Fully Catered", which was used.
+
+Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.

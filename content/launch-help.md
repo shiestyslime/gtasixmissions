@@ -5,7 +5,7 @@ slug: launch-help
 order: 3
 description: Fix GTA 6 storage errors, boxed codes, missing or locked downloads and Xbox One cloud access. Check offline play on PS5 and official server status.
 answer: Check [free space on the install drive](/launch-help/#not-enough-space), [which account redeemed the boxed code](/launch-help/#boxed-code-not-working), or [when your copy unlocks](/launch-help/#game-missing-or-locked). Xbox One plays through [cloud streaming](/launch-help/#xbox-one-cloud-gaming). For offline play or a possible outage, see [offline play and service status](/launch-help/#offline-play-and-service-status).
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ## Not enough space
@@ -73,7 +73,28 @@ If the game is installed but will not start on a second console or account, Play
 2. Buy GTA 6 separately. Use eligible Game Pass cloud access or purchased cloud playtime in supported markets. Check your console store for local availability and price.
 3. Use the Xbox Cloud Gaming option on your console. A native install compatibility message on Xbox One is expected. Streaming from your own console with Remote Play is a separate feature.
 
-## Crashes, autosave or a call that never comes {#latest-update}
+## Crashes, stuck missions, autosave or a call that never comes {#latest-update}
+
+{confirmed} Rockstar released a second update, Title Update 930.087.001, on November 30, 2026, for PS5 and Xbox Series X|S. Its notes list more than 100 fixes. The main ones for stuck players:
+
+- many problems in every chapter that blocked story progress
+- optional mission progress that got stuck
+- story missions that did not become available
+- **Fully Catered** showing twice and not completing. Rockstar says a reboot of the game now clears this.
+- being unable to switch characters after **Missing Tourists** in Chapter 3
+- the **It’s a Date** map marker disappearing
+- all mission markers vanishing from the map
+- time of day not moving on in Chapter 2
+- weather stuck, or changing very fast
+- black screens, crashes, and the "unable to autosave" warning showing when it should not
+- the wrong frame rate on Xbox Series X|S after resuming the game
+- GPS problems: wrong destinations, turns announced too early, no route line on the minimap
+- some Ultimate Edition items missing from in-game stores
+- BuckMe account interest not being paid
+
+Install the latest update, then restart the game and load your save. [Read Rockstar’s full notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s).
+
+### First update, November 23 {#first-update}
 
 {confirmed} Rockstar released the first post-launch update on November 23, 2026. Its notes list fixes for:
 
@@ -85,7 +106,7 @@ If the game is installed but will not start on a second console or account, Play
 - the gym deadlift bar not working
 - partners not handing over bags to sell to fences
 
-Install the update before you report one of these problems. {reported} Vice lists it as version 01.002.002 on PS5 and 1.0.2.2 on Xbox Series X|S. Vice says it reached PS5 players in waves over about six hours.
+{reported} Vice lists it as version 01.002.002 on PS5 and 1.0.2.2 on Xbox Series X|S. Vice says it reached PS5 players in waves over about six hours.
 
 If a problem continues after the update, report it to Rockstar Support.
 
@@ -140,6 +161,7 @@ Already playing? [Find a mission or objective](/missions/).
 - [PlayStation: turn on Console Sharing and Offline Play on PS5](https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/)
 - [PlayStation GTA VI support: which team handles which problem](https://www.playstation.com/en-us/support/games/gta-vi-support/)
 - [Rockstar Support: GTA VI launch update notes](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s)
+- [Rockstar Support: GTAVI Title Update 930.087.001 notes, November 30, 2026](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s)
 - [Vice: GTA 6 update 01.002.002 version numbers and rollout](https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/)
 - [PlayStation Network service status](https://status.playstation.com/)
 - [Xbox status](https://support.xbox.com/en-US/xbox-live-status)

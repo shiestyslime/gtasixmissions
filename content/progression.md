@@ -6,7 +6,7 @@ order: 7
 description: Find missing mission markers, check when character switching opens and locate the GTA 6 completion checklist after the credits.
 answer: When the game tells you to explore, open the map legend and look for a pink letter. The map may use your contact’s name. Early in Chapter 1, **Go See Cal** starts the mission **Unwanted Attention**. {src:7,8}
 aliases: game says to explore | no missions on map | no new missions | postgame | how to switch characters | 100 percent completion
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ## How do you progress in GTA 6?
@@ -25,7 +25,7 @@ A player in the launch-day [Reddit mission thread](https://www.reddit.com/r/GTA6
 
 **If the marker needs both leads**, open the map and look for the prompt to text the other character. GameSpot’s reviewer used this to arrange a meet-up at the mission. {src:14}
 
-**Update the game first.** {confirmed} Rockstar’s November 23 update fixed several phone calls that did not arrive, including calls that move the story on or unlock missions. Install the latest update, then load your save again. {src:15}
+**Update the game first.** {confirmed} Rockstar’s November 23 update fixed several phone calls that did not arrive, including calls that move the story on or unlock missions. Its November 30 update fixed story missions that did not become available, progress blockers in every chapter and mission markers vanishing from the map. Install the latest update, then load your save again. [See the main fixes](/launch-help/#latest-update). {src:15,16}
 
 **If you’re waiting on a call**, continue with available activities. PowerPyx found that some contacts in optional quest lines call back after other tasks or more story progress. The timing depends on the contact. {src:7}
 
@@ -88,3 +88,4 @@ Yes. Kotaku’s reviewer finished the game and returned to free roam. The [postg
 - [GTA Base’s in-game completion menu and checklist](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist)
 - [Tamoor Hussain’s GameSpot review on meeting a partner at a mission marker](https://www.gamespot.com/reviews/grand-theft-auto-6-review/)
 - [Rockstar Support: GTA VI launch update notes, November 23, 2026](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s)
+- [Rockstar Support: GTAVI Title Update 930.087.001 notes, November 30, 2026](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s)
