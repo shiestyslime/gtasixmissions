@@ -213,3 +213,22 @@ Community guides: none added or corrected this run. Each step needs two independ
 Not verified, left unchanged: the Rockstar Support launch updates page (timed out twice) and Rockstar Newswire (the page renders client-side, so no posts were readable). OpenCritic's player rating was left out because its basis is unclear.
 
 Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
+
+## 2026-12-09
+
+Post-launch run. Release still confirmed (November 19, 2026; `communityGuides.releaseSource` in site.json). Signal used: review score questions. The aggregator counts moved since December 8.
+
+Pages changed: reviews.
+
+Facts added:
+
+- {reported} Metacritic on December 9: Metascore 99 from 158 critic reviews, all positive. Platform list unchanged: PS5 99 from 164 reviews, Xbox Series X 99 from 14 reviews. User score 6.2, "Mixed or Average", from about 127,600 ratings, 54% positive and 37% negative (answer, score table note, FAQ). Source: https://www.metacritic.com/game/grand-theft-auto-vi/
+- {reported} OpenCritic on December 9: 98 Top Critic Average, 100% recommend, 159 critic reviews, up from 158 (score table, FAQ). Source: https://opencritic.com/game/15398/grand-theft-auto-vi
+
+Rechecked: search found no GTA VI title update after the November 30 update (930.087.001). Outlet patch coverage still ends there.
+
+Community guides: none added or corrected this run. Each step needs two independent first-hand groups, watched or read in full. That review did not fit this run.
+
+Not verified, left unchanged: Rockstar Support and Newswire pages were not read directly this run; only search coverage was checked. OpenCritic's player rating was left out because its basis is unclear.
+
+Build and check: `node build.mjs` built 79 pages, `node check.mjs` reported 0 problems.
